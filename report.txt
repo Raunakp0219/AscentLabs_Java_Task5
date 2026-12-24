@@ -1,0 +1,36 @@
+==============================================================================
+                      STUDENT REPORT CARD SUMMARY
+==============================================================================
+Source file : students.txt
+Generated   : 25 Dec 2026, 01:04
+
+Rank  Name                      Total   Out of   Percentage Grade  Result
+------------------------------------------------------------------------------
+1     Neha Patil                373.0    400.0       93.25% A+     PASS
+2     Aarav Sharma              344.0    400.0       86.00% A      PASS
+3     Dev Singh                 258.5    400.0       64.63% C      PASS
+4     Rohan Mehta               195.0    400.0       48.75% D      PASS
+5     Meera Iyer                134.0    400.0       33.50% F      FAIL
+------------------------------------------------------------------------------
+
+CLASS STATISTICS
+  Students            : 5
+  Class average       : 65.23%
+  Highest             : Neha Patil (93.25%)
+  Lowest              : Meera Iyer (33.50%)
+  Passed / Failed     : 4 / 1
+
+GRADE DISTRIBUTION
+  A+  : 1
+  A   : 1
+  B   : 0
+  C   : 1
+  D   : 1
+  F   : 1
+
+SKIPPED LINES (4)
+  Line 5: mark #1 ('abc') is not a valid number  [Sana Khan,abc,80,75,70]
+  Line 6: mark #3 is empty  [Kabir Joshi,72,68,,81]
+  Line 7: mark #1 (101) must be between 0 and 100  [Isha Nair,101,80,90,85]
+  Line 10: no marks given for Tara Das  [Tara Das]
+==============================================================================
